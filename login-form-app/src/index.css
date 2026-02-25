@@ -1,0 +1,15 @@
+:root {
+  --bs-primary: #7c3aed;          /* Purple */
+  --bs-primary-rgb: 124, 58, 237; /* Required */
+}
+
+
+.btn-primary {
+  background-color: #7c3aed !important;
+  border-color: #7c3aed !important;
+}
+
+.btn-primary:hover {
+  background-color: #6d28d9 !important;
+  border-color: #6d28d9 !important;
+}
