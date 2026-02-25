@@ -1,25 +1,34 @@
-**React UI Development Challenge - Password Reset/Forgot Password**
+**React UI development for Password Reset/Forgot Password**
 
-**Please follow the below Steps to quick start:**
+To get started with the React UI development for Password Reset/Forgot Password:
 
-**Step 1** - Download the project
+1. Download the project
+2. Navigate to the project folder:
 
-**Step 2** - cd /login-form-app/
+   ```bash
+   cd login-form-app
+   ```
+3. Install dependencies:
 
-**Step 3** - npm install
+   ```bash
+   npm install
+   ```
+4. Run the development server:
 
-**Step 4** - npm run dev
-
-**Step 5** - http://localhost:5173/login 
-
-Note:
-
-To simulate different test cases (success / failure), modify the configuration file:
-
-Path: **login-form-app/src/config/configs.ts**
-
-
+   ```bash
+   npm run dev
+   ```
+   
+5. Open in browser:
+   [http://localhost:5173/login](http://localhost:5173/login)
 
 
 
 
+**Note:**   
+To test success and failure scenarios, modify the configuration file:
+
+**Path:**
+`login-form-app/src/config/configs.ts`
+
+You can update the config values in this file to simulate different test cases.
